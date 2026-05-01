@@ -1,7 +1,7 @@
 let fuenteActual = 1
-const totalFuentes = 4
+const totalFuentes = 13
 
-console.log("Revisión de fuentes antes de compartir información")
+console.log("Revisión de fuentes antes de compartir información, para asi evitar la definformacion")
 
 while (fuenteActual <= totalFuentes) {
   console.log("Revisando fuente número:", fuenteActual)

@@ -1,47 +1,47 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 30 de abril del 2026
+Nombre de la rama: david_casanova
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
+Respuesta: Es ejecutar el mismo conjunto de pasos varias veces sin tener que escribirlos otra vez.
 
 2. ¿Qué es un ciclo while?
 
-Respuesta:
+Respuesta: Es una estructura que repite un bloque de codigo mientras una condicion sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
 
-Respuesta:
+Respuesta: Es la expresion que determina si el ciclo continua o se detiene.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
 
-Respuesta:
+Respuesta: Porque permite que la condicion deje de cumplirse y el ciclo termine
 
 5. ¿Qué es un ciclo infinito?
 
-Respuesta:
+Respuesta: Es un ciclo de nunca finaliza proque su condicion siempre es verdadera.
 
 6. ¿Qué hace el comando npm run practicar?
 
-Respuesta:
+Respuesta: Ejecuta el archivo ciclo-while.js usando Node.js, porque ese comando está definido en los scripts del archivo package.json.
 
 7. ¿Dónde está definido el comando practicar?
 
-Respuesta:
+Respuesta: Está definido en el archivo package.json, dentro de la sección "scripts".
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
 
-Respuesta:
+Respuesta: node archivo.js ejecuta directamente un archivo, mientras npm run practicar ejecuta un script previamente definido en package.json.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
 
-Respuesta:
+Respuesta: Sirve para ir revisando información de manera continua hasta que ya no haya más por revisar o se cumpla lo que se está buscando.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
 
-Respuesta:
+Respuesta: Sirve para estar revisando constantemente el estado de las propuestas y ver cómo van avanzando con el tiempo.

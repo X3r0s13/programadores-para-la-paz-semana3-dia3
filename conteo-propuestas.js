@@ -1,10 +1,10 @@
 let propuestaActual = 1
-const totalPropuestas = 5
+const totalPropuestas = 13
 
 console.log("Conteo de propuestas comunitarias")
 
 while (propuestaActual <= totalPropuestas) {
-  console.log("Revisando propuesta número:", propuestaActual)
+  console.log("Revisando la propuesta número:", propuestaActual)
   propuestaActual = propuestaActual + 1
 }
 

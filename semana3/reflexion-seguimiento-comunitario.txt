@@ -1,8 +1,8 @@
 Reflexión sobre seguimiento comunitario – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 30 de abril del 2026
+Nombre de la rama: david_casanova
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,9 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+Una comunidad necesita repetir procesos de revisión, seguimiento y verificación porque así puede tomar 
+decisiones más seguras y bien fundamentadas. El seguimiento ciudadano permite comprobar si lo que se 
+propone realmente se cumple; la revisión de información asegura que los datos sean correctos; la confianza 
+comunitaria crece cuando todo se hace con cuidado; la participación sostenida se mantiene porque la gente 
+ve resultados; la transparencia se fortalece al no dejar nada sin revisar; la prevención de desinformación 
+evita errores por información falsa; y la responsabilidad digital impulsa a usar la información de forma consciente.
